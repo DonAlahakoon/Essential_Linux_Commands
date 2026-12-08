@@ -73,6 +73,10 @@ Ctrl + G              Help
 > [!WARNING]
 > In most Linux Distros `vim` command will not work but `vi` will work. Vi is the Vim's older ancestor.
 
+> [!Important]
+> In case of a `vi` not working in a minimal distro, use `cat > text.txt` and press `Ctrl + D` when done. <br>
+> Many Kubernetes container images are minimal images, and they don't include text editors such as `vi` or `vim`.
+
 > [!CAUTION]
 > Hit `I` to start editing
 > When done use hit `ESC` and `:wq`
